@@ -1,0 +1,3 @@
+#!/bin/bash
+set -e
+dpkg-divert --remove --rename /usr/sbin/start-stop-daemon || true

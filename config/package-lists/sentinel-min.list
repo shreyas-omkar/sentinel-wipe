@@ -1,0 +1,8 @@
+busybox
+coreutils
+util-linux
+nvme-cli
+hdparm
+gdisk
+openssl
+jq

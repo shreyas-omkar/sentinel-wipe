@@ -1,0 +1,11 @@
+.build/
+cache/
+chroot/
+iso-root/
+attestations/
+binary.*
+disk.img
+*.iso
+*.squashfs
+*.img
+config/includes.chroot/usr/local/bin/sentinel/keys/*.pem
